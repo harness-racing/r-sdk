@@ -1,0 +1,4 @@
+^\.github$
+^examples$
+^CHANGELOG\.md$
+^tests/fixtures$

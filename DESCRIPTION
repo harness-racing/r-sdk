@@ -1,0 +1,14 @@
+Package: harnessracing
+Title: Trotting and Pacing Results, Racecards and Statistics as Data Frames
+Version: 1.0.0
+Author: Harness Racing API [aut]
+Maintainer: Harness Racing API <harness-racing@users.noreply.github.com>
+Description: Harness racing results, racecards, horses, drivers, trainers, speed figures, ratings and racecourse statistics from the Harness Racing API, as data frames.
+License: MIT + file LICENSE
+URL: https://harnessracingapi.com, https://github.com/harness-racing/r-sdk
+BugReports: https://github.com/harness-racing/r-sdk/issues
+Depends: R (>= 4.0)
+Imports: curl, jsonlite
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
